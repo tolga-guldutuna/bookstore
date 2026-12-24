@@ -1,0 +1,9 @@
+# Isolated in-memory database, so tests never reach a local MySQL server.
+spring:
+  datasource:
+    url: jdbc:h2:mem:bookstore;MODE=MySQL;DB_CLOSE_DELAY=-1
+    username: sa
+    password:
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
